@@ -24,3 +24,5 @@ La consola se usa principalmente para depurar y revisar información como desarr
 El `div` permite mostrar contenido dentro de una zona específica de la página.
 
 Para depurar usaría `console.log()`, porque permite revisar información sin afectar la vista del usuario. Para mostrar información al usuario final usaría el DOM, porque se integra mejor con el contenido de la página.
+
+https://github.com/IgnaciaMamani/actividad-hola-mundo.git
